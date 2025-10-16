@@ -85,11 +85,11 @@ export default function FactChecker() {
     return data;
   };
 
-  const verifyClaim = async (claim: string, original_text: string, exasources: any) => {
+  const verifyClaim = async (claim: string, original_text: string, exactsources: any) => {
     const response = await fetch('/api/verifyclaims', {
       method: 'POST',
       headers: { 'Content-Type': 'application/json' },
-      body: JSON.stringify({ claim, original_text, exasources }),
+      body: JSON.stringify({ claim, original_text, exactsources }),
     });
 
     if (!response.ok) {

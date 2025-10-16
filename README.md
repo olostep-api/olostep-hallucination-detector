@@ -1,36 +1,84 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://github.com/vercel/next.js/tree/canary/packages/create-next-app).
+# ✨ AI Content Verification Tool
+### Powered by [Olostep API](https://olostep.com) - Intelligent Web Data Extraction
 
-## Getting Started
+![Screenshot](./public/opengraph-image.png)
 
-First, run the development server:
+## 🎯 What is this?
 
+An open-source fact-checking tool that verifies AI-generated content against real web data. Paste your content, and it instantly identifies inaccuracies and suggests corrections backed by credible sources.
+
+## 🚀 Features
+
+- **Smart Claim Detection** - Automatically extracts verifiable statements from your text
+- **Real-time Verification** - Cross-references claims with live web data
+- **Source Citations** - Every verdict includes links to supporting evidence
+- **One-click Fixes** - Accept suggested corrections instantly
+
+## 🛠️ How It Works
+
+1. **Extract** - AI breaks your content into individual factual claims
+2. **Search** - Olostep API finds authoritative sources for each claim
+3. **Verify** - Cross-references claims against discovered sources
+4. **Display** - Shows results with color-coded accuracy indicators
+
+## 💻 Stack
+
+- **Framework**: Next.js 14 + TypeScript
+- **Styling**: Tailwind CSS
+- **Search API**: [Olostep](https://olostep.com) - AI-powered web scraping
+- **LLM**: Google Gemini 2.0 Flash
+- **Hosting**: Vercel
+
+## 📦 Quick Start
+
+**1. Clone & Install**
 ```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
+git clone https://github.com/yourusername/olostep-hallucination-detector.git
+cd olostep-hallucination-detector
+npm install
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+**2. Add API Keys**
 
-You can start editing the page by modifying `app/page.js`. The page auto-updates as you edit the file.
+Create `.env.local`:
+```bash
+OLOSTEP_API_KEY=your_olostep_key
+GOOGLE_GENERATIVE_AI_API_KEY=your_gemini_key
+```
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+**3. Run**
+```bash
+npm run dev
+```
 
-## Learn More
+Visit `http://localhost:3000`
 
-To learn more about Next.js, take a look at the following resources:
+## 🔑 Get API Keys
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+- **Olostep**: [Get key](https://olostep.com)
+- **Google Gemini**: [Get key](https://ai.google.dev/)
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+## 📖 About Olostep
 
-## Deploy on Vercel
+[Olostep](https://olostep.com) is a unified Web Data API built for AI agents and research workflows. It handles the complexity of web scraping so your AI can focus on intelligence, not infrastructure.
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+**Why Olostep powers this tool:**
+- **AI-Native Search** - `/answers` endpoint returns structured data optimized for LLM consumption
+- **Clean Extraction** - Handles JavaScript rendering, proxies, and rate limits automatically
+- **Structured Parsers** - Pre-built extractors for common data patterns, or create custom ones with prompts
+- **Reliable at Scale** - 99.5% uptime with support for millions of requests per month
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+**Key Features:**
+- 🔍 Search the web and get AI-ready answers
+- 🕷️ Crawl entire websites without sitemaps
+- 📄 Parse PDFs, HTML, and documents into clean Markdown/JSON
+- 🤖 Automate browser actions (click, fill forms, scroll)
+- 💰 Cost-effective - Only pay for successful requests (starts at $9/month for 5K requests)
+
+Perfect for fact-checking, research agents, lead generation, and any AI application that needs real-time web data.
+
+[Get Free API Keys](https://olostep.com) • [View Documentation](https://docs.olostep.com)
+
+---
+
+Built with ❤️ by team Olostep

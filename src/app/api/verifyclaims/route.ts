@@ -4,12 +4,12 @@ export const maxDuration = 60;
 
 export async function POST(req: NextRequest) {
   try {
-    const { claim, original_text, exasources } = await req.json();
+    const { claim, original_text, exactsources } = await req.json();
 
     // extract assessment from olostep results
-    const assessment = exasources[0]?.assessment || 'Insufficient Information';
-    const olostepSummary = exasources[0]?.text || '';
-    const allSources = exasources[0]?.all_sources || [];
+    const assessment = exactsources[0]?.assessment || 'Insufficient Information';
+    const olostepSummary = exactsources[0]?.text || '';
+    const allSources = exactsources[0]?.all_sources || [];
 
     // create proper summary
     let summary = olostepSummary;
